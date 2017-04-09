@@ -23,7 +23,7 @@
 	  [
 	    {
 	      "id": <event id : integer>,
-	      "date": <date : string '%Y-%m-%d'>,
+	      "origin_date": <date : string '%Y-%m-%d'>,
 	      "is_lunar" : <음력 여부 : boolean>,
 	      "title": <title : string>,
 	      "summary": <summary : string>,
