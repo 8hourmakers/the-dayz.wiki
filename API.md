@@ -23,7 +23,8 @@
 	  [
 	    {
 	      "id": <event id : integer>,
-	      "origin_date": <date : string '%Y-%m-%d'>,
+	      "origin_date": <date : string '%m-%d'>,
+              "converted_date": <date : string '%m-%d'>,
 	      "is_lunar" : <음력 여부 : boolean>,
 	      "title": <title : string>,
 	      "summary": <summary : string>,
@@ -44,7 +45,8 @@
   ```
     {
       "is_lunar" : <음력 여부 : boolean>,
-      "date": <date : string '%m-%d'>,
+      "origin_date": <date : string '%m-%d'>,
+      "converted_date": <date : string '%m-%d'>,
       "title": <title : string>,
       "type": <type : string>
       "image_url": <image url : string>,
@@ -66,7 +68,8 @@
   ```
     {
       "id": <event id : integer>,
-      "date": <date : string '%Y-%m-%d'>,
+      "origin_date": <date : string '%m-%'>,
+      "converted_date": <date : string '%m-%d'>,
       "is_lunar" : <음력 여부 : boolean>,
       "title": <title : string>,
       "type": <type : string>
@@ -87,7 +90,8 @@
   ```     
    {
       "is_lunar" : <음력 여부 : boolean>,
-      "date": <date : string '%m-%d'>,
+      "origin_date": <date : string '%m-%d'>,
+      "converted_date": <date : string '%m-%d'>,
       "title": <title : string>,
       "type": <type : string>
       "image_url": <image url : string>,
