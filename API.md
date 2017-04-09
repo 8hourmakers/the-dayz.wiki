@@ -14,7 +14,6 @@
   /api/events/?
   (year=<년 필터 : integer (default 현재 연도)>&)
   (month=<월 필터 : integer>&)
-  (date=<날짜 필터 : MM/DD>&)
   (type=<이벤트 타입 : string>&)
   ```
 * **Request**
