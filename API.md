@@ -1,5 +1,8 @@
 # API
 
+* **Default URL**
+  http://www.rememberdayz.com
+
 ## 이벤트 전체 데이터 가져오기
 
 * **Service**
@@ -8,7 +11,7 @@
   `GET`
 * **URL**
   ```
-  /the_dayz/api/events/?
+  /api/events/?
   (month=<월 필터 : integer>&)
   (date=<날짜 필터 : MM/DD>&)
   (type=<이벤트 타입 : string>&)
@@ -36,7 +39,7 @@
 * **Service** 
   events
 * **Method**   `POST`
-* **URL**   `/the_dayz/api/events/`
+* **URL**   `/api/events/`
 * **Request**   
   ```
     {
@@ -57,7 +60,7 @@
 
 * **Service**    events
 * **Method**   `GET`
-* **URL**   `/the_dayz/api/events/<event id : integer>`
+* **URL**   `/api/events/<event id : integer>`
 * **Request**
 * **Response**   
   ```
@@ -78,7 +81,7 @@
 
 * **Service**    events
 * **Method**   `GET`
-* **URL**   `/the_dayz/api/events/near/`
+* **URL**   `/api/events/near/`
 * **Request** 
 * **Response**   
   ```     
