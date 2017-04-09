@@ -1,0 +1,94 @@
+# API
+
+## 이벤트 전체 데이터 가져오기
+
+* **Service**
+  events
+* **Method**
+  `GET`
+* **URL**
+  ```
+  /the_dayz/api/events/?
+  (month=<월 필터 : integer>&)
+  (date=<날짜 필터 : MM/DD>&)
+  (type=<이벤트 타입 : string>&)
+  ```
+* **Request**
+* **Response**
+  ```
+	{
+	  [
+	    {
+	      "id": <event id : integer>,
+	      "date": <date : string '%Y-%m-%d'>,
+	      "is_lunar" : <음력 여부 : boolean>,
+	      "title": <title : string>,
+	      "summary": <summary : string>,
+	      "image_url": <image url : string>,
+	      "type": <type : string>
+	    },...
+	  ]
+	}  
+  ```
+
+## 이벤트 등록하기
+
+* **Service** 
+  events
+* **Method**   `POST`
+* **URL**   `/the_dayz/api/events/`
+* **Request**   
+  ```
+    {
+      "is_lunar" : <음력 여부 : boolean>,
+      "date": <date : string '%m-%d'>,
+      "title": <title : string>,
+      "type": <type : string>
+      "image_url": <image url : string>,
+      "content" : <content : string>
+    }
+  ``` 
+* **Response**
+  `success 200`
+  
+
+
+## 이벤트 특정 데이터 가져오기
+
+* **Service**    events
+* **Method**   `GET`
+* **URL**   `/the_dayz/api/events/<event id : integer>`
+* **Request**
+* **Response**   
+  ```
+    {
+      "id": <event id : integer>,
+      "date": <date : string '%Y-%m-%d'>,
+      "is_lunar" : <음력 여부 : boolean>,
+      "title": <title : string>,
+      "type": <type : string>
+      "image_url": <image url : string>,
+      "summary": <summary : string>,
+      "content" : <content : string>
+    }
+  ```
+
+
+## 남은 최신 이벤트
+
+* **Service**    events
+* **Method**   `GET`
+* **URL**   `/the_dayz/api/events/near/`
+* **Request** 
+* **Response**   
+  ```     
+   {
+      "is_lunar" : <음력 여부 : boolean>,
+      "date": <date : string '%m-%d'>,
+      "title": <title : string>,
+      "type": <type : string>
+      "image_url": <image url : string>,
+      "content" : <content : string>
+    }   
+  ```
+
